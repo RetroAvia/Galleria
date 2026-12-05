@@ -1,0 +1,2087 @@
+{
+  "generatedAt": "2026-12-06",
+  "categories": [
+    {
+      "id": "casio",
+      "it": "Casio Custom",
+      "en": "Custom Casio"
+    },
+    {
+      "id": "gba-sp",
+      "it": "GBA SP",
+      "en": "GBA SP"
+    },
+    {
+      "id": "gba",
+      "it": "GBA",
+      "en": "GBA"
+    },
+    {
+      "id": "gbc",
+      "it": "GBC",
+      "en": "GBC"
+    },
+    {
+      "id": "dsi",
+      "it": "Nintendo DSi",
+      "en": "Nintendo DSi"
+    },
+    {
+      "id": "3d",
+      "it": "Stampa 3D",
+      "en": "3D Printing"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "casio-blastoise",
+      "title": "Casio F-91W Blastoise",
+      "titleEn": "Casio F-91W Blastoise",
+      "category": "casio",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/orologi/casio-f91w",
+      "isCustomDm": false,
+      "description": "Casio F-91W personalizzato a tema Blastoise con quadrante stampato su misura e filtro/grafica coordinata.",
+      "descriptionEn": "Custom Blastoise-themed Casio F-91W featuring a custom printed dial insert and matching artwork.",
+      "photos": [
+        {
+          "full": "./assets/projects/casio-blastoise-01.webp",
+          "thumb": "./assets/thumbs/casio-blastoise-01.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/casio-blastoise-02.webp",
+          "thumb": "./assets/thumbs/casio-blastoise-02.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/casio-blastoise-03.webp",
+          "thumb": "./assets/thumbs/casio-blastoise-03.webp",
+          "w": 1280,
+          "h": 956
+        }
+      ]
+    },
+    {
+      "slug": "casio-zelda",
+      "title": "Casio F-91W Zelda",
+      "titleEn": "Casio F-91W Zelda",
+      "category": "casio",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/orologi/casio-f91w",
+      "isCustomDm": false,
+      "description": "Casio F-91W personalizzato a tema Zelda con quadrante stampato su misura e filtro/grafica coordinata.",
+      "descriptionEn": "Custom Zelda-themed Casio F-91W featuring a custom printed dial insert and matching artwork.",
+      "photos": [
+        {
+          "full": "./assets/projects/casio-zelda-01.webp",
+          "thumb": "./assets/thumbs/casio-zelda-01.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/casio-zelda-02.webp",
+          "thumb": "./assets/thumbs/casio-zelda-02.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/casio-zelda-03.webp",
+          "thumb": "./assets/thumbs/casio-zelda-03.webp",
+          "w": 1280,
+          "h": 956
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-charizard",
+      "title": "Game Boy Advance SP Charizard",
+      "titleEn": "Game Boy Advance SP Charizard",
+      "category": "gba-sp",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Charizard: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Charizard Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-charizard-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-charizard-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-charizard-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-charizard-02.webp",
+          "w": 1280,
+          "h": 878
+        },
+        {
+          "full": "./assets/projects/gba-sp-charizard-03.webp",
+          "thumb": "./assets/thumbs/gba-sp-charizard-03.webp",
+          "w": 1280,
+          "h": 1041
+        },
+        {
+          "full": "./assets/projects/gba-sp-charizard-04.webp",
+          "thumb": "./assets/thumbs/gba-sp-charizard-04.webp",
+          "w": 1280,
+          "h": 1028
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-gengar",
+      "title": "Game Boy Advance SP Gengar",
+      "titleEn": "Game Boy Advance SP Gengar",
+      "category": "gba-sp",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Gengar: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Gengar Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-gengar-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-gengar-01.webp",
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "full": "./assets/projects/gba-sp-gengar-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-gengar-02.webp",
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "full": "./assets/projects/gba-sp-gengar-03.webp",
+          "thumb": "./assets/thumbs/gba-sp-gengar-03.webp",
+          "w": 810,
+          "h": 1080
+        },
+        {
+          "full": "./assets/projects/gba-sp-gengar-04.webp",
+          "thumb": "./assets/thumbs/gba-sp-gengar-04.webp",
+          "w": 811,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-lugia",
+      "title": "Game Boy Advance SP Lugia",
+      "titleEn": "Game Boy Advance SP Lugia",
+      "category": "gba-sp",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Lugia: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Lugia Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-lugia-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-01.webp",
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "full": "./assets/projects/gba-sp-lugia-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-02.webp",
+          "w": 1080,
+          "h": 712
+        },
+        {
+          "full": "./assets/projects/gba-sp-lugia-03.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-03.webp",
+          "w": 810,
+          "h": 1080
+        },
+        {
+          "full": "./assets/projects/gba-sp-lugia-04.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-04.webp",
+          "w": 810,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-mega-charizard-x",
+      "title": "Game Boy Advance SP Mega Charizard X",
+      "titleEn": "Game Boy Advance SP Mega Charizard X",
+      "category": "gba-sp",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Mega Charizard X: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Mega Charizard X Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-mega-charizard-x-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-charizard-x-01.webp",
+          "w": 1280,
+          "h": 859
+        },
+        {
+          "full": "./assets/projects/gba-sp-mega-charizard-x-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-charizard-x-02.webp",
+          "w": 1280,
+          "h": 859
+        },
+        {
+          "full": "./assets/projects/gba-sp-mega-charizard-x-03.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-charizard-x-03.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-mega-charizard-x-04.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-charizard-x-04.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-mega-shiny-rayquaza",
+      "title": "Game Boy Advance SP Mega Shiny Rayquaza",
+      "titleEn": "Game Boy Advance SP Mega Shiny Rayquaza",
+      "category": "gba-sp",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Mega Shiny Rayquaza: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Mega Shiny Rayquaza Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-mega-shiny-rayquaza-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-shiny-rayquaza-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-mega-shiny-rayquaza-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-shiny-rayquaza-02.webp",
+          "w": 853,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-mega-shiny-rayquaza-03.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-shiny-rayquaza-03.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-mega-shiny-rayquaza-04.webp",
+          "thumb": "./assets/thumbs/gba-sp-mega-shiny-rayquaza-04.webp",
+          "w": 853,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-pikachu-2-0",
+      "title": "Game Boy Advance SP Pikachu 2.0",
+      "titleEn": "Game Boy Advance SP Pikachu 2.0",
+      "category": "gba-sp",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Pikachu 2.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Pikachu 2.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-pikachu-2-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-2-0-01.webp",
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "full": "./assets/projects/gba-sp-pikachu-2-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-2-0-02.webp",
+          "w": 1080,
+          "h": 720
+        },
+        {
+          "full": "./assets/projects/gba-sp-pikachu-2-0-03.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-2-0-03.webp",
+          "w": 1080,
+          "h": 1065
+        },
+        {
+          "full": "./assets/projects/gba-sp-pikachu-2-0-04.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-2-0-04.webp",
+          "w": 800,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-stranger-things",
+      "title": "Game Boy Advance SP Stranger Things",
+      "titleEn": "Game Boy Advance SP Stranger Things",
+      "category": "gba-sp",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Stranger Things: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Stranger Things Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-stranger-things-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-stranger-things-01.webp",
+          "w": 896,
+          "h": 1200
+        },
+        {
+          "full": "./assets/projects/gba-sp-stranger-things-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-stranger-things-02.webp",
+          "w": 896,
+          "h": 1200
+        },
+        {
+          "full": "./assets/projects/gba-sp-stranger-things-03.webp",
+          "thumb": "./assets/thumbs/gba-sp-stranger-things-03.webp",
+          "w": 896,
+          "h": 1200
+        },
+        {
+          "full": "./assets/projects/gba-sp-stranger-things-04.webp",
+          "thumb": "./assets/thumbs/gba-sp-stranger-things-04.webp",
+          "w": 896,
+          "h": 1200
+        }
+      ]
+    },
+    {
+      "slug": "gba-groudon",
+      "title": "Game Boy Advance Groudon",
+      "titleEn": "Game Boy Advance Groudon",
+      "category": "gba",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/game-boy-advance",
+      "isCustomDm": false,
+      "description": "Game Boy Advance custom a tema Groudon con schermo IPS laminato, scocca personalizzata e controlli revisionati.",
+      "descriptionEn": "Custom Groudon Game Boy Advance build featuring a laminated IPS screen, custom shell and serviced controls.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-groudon-01.webp",
+          "thumb": "./assets/thumbs/gba-groudon-01.webp",
+          "w": 1200,
+          "h": 896
+        },
+        {
+          "full": "./assets/projects/gba-groudon-02.webp",
+          "thumb": "./assets/thumbs/gba-groudon-02.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/gba-groudon-03.webp",
+          "thumb": "./assets/thumbs/gba-groudon-03.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/gba-groudon-04.webp",
+          "thumb": "./assets/thumbs/gba-groudon-04.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gbc-charizard",
+      "title": "Game Boy Color Charizard",
+      "titleEn": "Game Boy Color Charizard",
+      "category": "gbc",
+      "featured": true,
+      "configUrl": "https://configuratore-five.vercel.app/console/game-boy-color",
+      "isCustomDm": false,
+      "description": "Game Boy Color custom Charizard: display retroilluminato ad alta nitidezza, scocca curata e audio testato.",
+      "descriptionEn": "Custom Charizard Game Boy Color with backlit display, custom shell and fully tested audio.",
+      "photos": [
+        {
+          "full": "./assets/projects/gbc-charizard-01.webp",
+          "thumb": "./assets/thumbs/gbc-charizard-01.webp",
+          "w": 714,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gbc-charizard-02.webp",
+          "thumb": "./assets/thumbs/gbc-charizard-02.webp",
+          "w": 714,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gbc-charizard-03.webp",
+          "thumb": "./assets/thumbs/gbc-charizard-03.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gbc-charizard-04.webp",
+          "thumb": "./assets/thumbs/gbc-charizard-04.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "dsi-spiderman",
+      "title": "Nintendo DSi Spider-Man",
+      "titleEn": "Nintendo DSi Spider-Man",
+      "category": "dsi",
+      "featured": true,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Nintendo DSi personalizzato a tema Spider-Man con grafica dedicata, finitura lucida e doppio display revisionato.",
+      "descriptionEn": "Custom Spider-Man Nintendo DSi featuring dedicated artwork, glossy finish and serviced dual screens.",
+      "photos": [
+        {
+          "full": "./assets/projects/dsi-spiderman-01.webp",
+          "thumb": "./assets/thumbs/dsi-spiderman-01.webp",
+          "w": 896,
+          "h": 1200
+        },
+        {
+          "full": "./assets/projects/dsi-spiderman-02.webp",
+          "thumb": "./assets/thumbs/dsi-spiderman-02.webp",
+          "w": 896,
+          "h": 1200
+        },
+        {
+          "full": "./assets/projects/dsi-spiderman-03.webp",
+          "thumb": "./assets/thumbs/dsi-spiderman-03.webp",
+          "w": 896,
+          "h": 1200
+        },
+        {
+          "full": "./assets/projects/dsi-spiderman-04.webp",
+          "thumb": "./assets/thumbs/dsi-spiderman-04.webp",
+          "w": 896,
+          "h": 1200
+        }
+      ]
+    },
+    {
+      "slug": "custodia-3d-gba-sp-umbreon-vmax",
+      "title": "Custodia 3D GBA SP Umbreon VMAX",
+      "titleEn": "Umbreon VMAX 3D GBA SP Case",
+      "category": "3d",
+      "featured": true,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Custodia protettiva stampata in 3D multicolore ispirata a Umbreon VMAX, modellata su misura per Game Boy Advance SP.",
+      "descriptionEn": "Multi-color 3D-printed protective case inspired by Umbreon VMAX, custom-fitted for Game Boy Advance SP.",
+      "photos": [
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-umbreon-vmax-01.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-umbreon-vmax-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-umbreon-vmax-02.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-umbreon-vmax-02.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-umbreon-vmax-03.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-umbreon-vmax-03.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-umbreon-vmax-04.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-umbreon-vmax-04.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "retroclicker-antistress",
+      "title": "RetroClicker Antistress 3D",
+      "titleEn": "3D RetroClicker Fidget",
+      "category": "3d",
+      "featured": true,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Gadget antistress meccanico ispirato ai tasti delle console retro, stampato in 3D con click tattile appagante.",
+      "descriptionEn": "Mechanical retro-console inspired 3D-printed fidget clicker with crisp tactile feel.",
+      "photos": [
+        {
+          "full": "./assets/projects/retroclicker-antistress-01.webp",
+          "thumb": "./assets/thumbs/retroclicker-antistress-01.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/retroclicker-antistress-02.webp",
+          "thumb": "./assets/thumbs/retroclicker-antistress-02.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/retroclicker-antistress-03.webp",
+          "thumb": "./assets/thumbs/retroclicker-antistress-03.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/retroclicker-antistress-04.webp",
+          "thumb": "./assets/thumbs/retroclicker-antistress-04.webp",
+          "w": 1280,
+          "h": 960
+        }
+      ]
+    },
+    {
+      "slug": "stand-gengar-3d",
+      "title": "Stand Gengar 3D",
+      "titleEn": "3D Gengar Display Stand",
+      "category": "3d",
+      "featured": true,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Stand da collezione stampato in 3D raffigurante Gengar, perfetto per console portatili, smartphone e vetrina.",
+      "descriptionEn": "Collectible 3D-printed Gengar display stand for handheld consoles, phones and shelves.",
+      "photos": [
+        {
+          "full": "./assets/projects/stand-gengar-3d-01.webp",
+          "thumb": "./assets/thumbs/stand-gengar-3d-01.webp",
+          "w": 1280,
+          "h": 714
+        },
+        {
+          "full": "./assets/projects/stand-gengar-3d-02.webp",
+          "thumb": "./assets/thumbs/stand-gengar-3d-02.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/stand-gengar-3d-03.webp",
+          "thumb": "./assets/thumbs/stand-gengar-3d-03.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/stand-gengar-3d-04.webp",
+          "thumb": "./assets/thumbs/stand-gengar-3d-04.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "casio-harry-potter",
+      "title": "Casio F-91W Harry Potter",
+      "titleEn": "Casio F-91W Harry Potter",
+      "category": "casio",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/orologi/casio-f91w",
+      "isCustomDm": false,
+      "description": "Casio F-91W personalizzato a tema Harry Potter con quadrante stampato su misura e filtro/grafica coordinata.",
+      "descriptionEn": "Custom Harry Potter-themed Casio F-91W featuring a custom printed dial insert and matching artwork.",
+      "photos": [
+        {
+          "full": "./assets/projects/casio-harry-potter-01.webp",
+          "thumb": "./assets/thumbs/casio-harry-potter-01.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/casio-harry-potter-02.webp",
+          "thumb": "./assets/thumbs/casio-harry-potter-02.webp",
+          "w": 1280,
+          "h": 956
+        }
+      ]
+    },
+    {
+      "slug": "casio-spider-man",
+      "title": "Casio F-91W Spider-Man",
+      "titleEn": "Casio F-91W Spider-Man",
+      "category": "casio",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/orologi/casio-f91w",
+      "isCustomDm": false,
+      "description": "Casio F-91W personalizzato a tema Spider-Man con quadrante stampato su misura e filtro/grafica coordinata.",
+      "descriptionEn": "Custom Spider-Man-themed Casio F-91W featuring a custom printed dial insert and matching artwork.",
+      "photos": [
+        {
+          "full": "./assets/projects/casio-spider-man-01.webp",
+          "thumb": "./assets/thumbs/casio-spider-man-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/casio-spider-man-02.webp",
+          "thumb": "./assets/thumbs/casio-spider-man-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "casio-star-wars",
+      "title": "Casio F-91W Star Wars",
+      "titleEn": "Casio F-91W Star Wars",
+      "category": "casio",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/orologi/casio-f91w",
+      "isCustomDm": false,
+      "description": "Casio F-91W personalizzato a tema Star Wars con quadrante stampato su misura e filtro/grafica coordinata.",
+      "descriptionEn": "Custom Star Wars-themed Casio F-91W featuring a custom printed dial insert and matching artwork.",
+      "photos": [
+        {
+          "full": "./assets/projects/casio-star-wars-01.webp",
+          "thumb": "./assets/thumbs/casio-star-wars-01.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/casio-star-wars-02.webp",
+          "thumb": "./assets/thumbs/casio-star-wars-02.webp",
+          "w": 1280,
+          "h": 956
+        }
+      ]
+    },
+    {
+      "slug": "casio-venusaur",
+      "title": "Casio F-91W Venusaur",
+      "titleEn": "Casio F-91W Venusaur",
+      "category": "casio",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/orologi/casio-f91w",
+      "isCustomDm": false,
+      "description": "Casio F-91W personalizzato a tema Venusaur con quadrante stampato su misura e filtro/grafica coordinata.",
+      "descriptionEn": "Custom Venusaur-themed Casio F-91W featuring a custom printed dial insert and matching artwork.",
+      "photos": [
+        {
+          "full": "./assets/projects/casio-venusaur-01.webp",
+          "thumb": "./assets/thumbs/casio-venusaur-01.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/casio-venusaur-02.webp",
+          "thumb": "./assets/thumbs/casio-venusaur-02.webp",
+          "w": 1280,
+          "h": 956
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-alolan-raichu",
+      "title": "Game Boy Advance SP Alolan Raichu",
+      "titleEn": "Game Boy Advance SP Alolan Raichu",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Alolan Raichu: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Alolan Raichu Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-alolan-raichu-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-alolan-raichu-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-alolan-raichu-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-alolan-raichu-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-ash-team-pokemon",
+      "title": "Game Boy Advance SP Ash & Team Pokemon",
+      "titleEn": "Game Boy Advance SP Ash & Team Pokemon",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Ash & Team Pokemon: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Ash & Team Pokemon Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-ash-team-pokemon-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-ash-team-pokemon-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-ash-team-pokemon-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-ash-team-pokemon-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-blastoise",
+      "title": "Game Boy Advance SP Blastoise",
+      "titleEn": "Game Boy Advance SP Blastoise",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Blastoise: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Blastoise Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-blastoise-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-blastoise-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-blastoise-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-blastoise-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-blue",
+      "title": "Game Boy Advance SP Blue",
+      "titleEn": "Game Boy Advance SP Blue",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Blue: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Blue Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-blue-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-blue-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-blue-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-blue-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-charizard-2-0",
+      "title": "Game Boy Advance SP Charizard 2.0",
+      "titleEn": "Game Boy Advance SP Charizard 2.0",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Charizard 2.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Charizard 2.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-charizard-2-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-charizard-2-0-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-charizard-2-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-charizard-2-0-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-clear-blue",
+      "title": "Game Boy Advance SP Clear Blue",
+      "titleEn": "Game Boy Advance SP Clear Blue",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Clear Blue: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Clear Blue Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-clear-blue-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-clear-blue-01.webp",
+          "w": 1080,
+          "h": 762
+        },
+        {
+          "full": "./assets/projects/gba-sp-clear-blue-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-clear-blue-02.webp",
+          "w": 1080,
+          "h": 743
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-clear-orange",
+      "title": "Game Boy Advance SP Clear Orange",
+      "titleEn": "Game Boy Advance SP Clear Orange",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Clear Orange: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Clear Orange Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-clear-orange-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-clear-orange-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-clear-orange-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-clear-orange-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-clear-white",
+      "title": "Game Boy Advance SP Clear White",
+      "titleEn": "Game Boy Advance SP Clear White",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Clear White: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Clear White Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-clear-white-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-clear-white-01.webp",
+          "w": 1080,
+          "h": 796
+        },
+        {
+          "full": "./assets/projects/gba-sp-clear-white-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-clear-white-02.webp",
+          "w": 1080,
+          "h": 765
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-dragonite",
+      "title": "Game Boy Advance SP Dragonite",
+      "titleEn": "Game Boy Advance SP Dragonite",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Dragonite: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Dragonite Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-dragonite-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-dragonite-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-dragonite-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-dragonite-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-dragonite-spaziale",
+      "title": "Game Boy Advance SP Dragonite Spaziale",
+      "titleEn": "Game Boy Advance SP Dragonite Spaziale",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Dragonite Spaziale: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Dragonite Spaziale Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-dragonite-spaziale-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-dragonite-spaziale-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-dragonite-spaziale-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-dragonite-spaziale-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-garchomp",
+      "title": "Game Boy Advance SP Garchomp",
+      "titleEn": "Game Boy Advance SP Garchomp",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Garchomp: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Garchomp Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-garchomp-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-garchomp-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-garchomp-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-garchomp-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-gengar-2-0",
+      "title": "Game Boy Advance SP Gengar 2.0",
+      "titleEn": "Game Boy Advance SP Gengar 2.0",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Gengar 2.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Gengar 2.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-gengar-2-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-gengar-2-0-01.webp",
+          "w": 1080,
+          "h": 701
+        },
+        {
+          "full": "./assets/projects/gba-sp-gengar-2-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-gengar-2-0-02.webp",
+          "w": 1080,
+          "h": 738
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-giratina",
+      "title": "Game Boy Advance SP Giratina",
+      "titleEn": "Game Boy Advance SP Giratina",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Giratina: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Giratina Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-giratina-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-giratina-01.webp",
+          "w": 956,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-giratina-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-giratina-02.webp",
+          "w": 956,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-giratina-purple",
+      "title": "Game Boy Advance SP Giratina Purple",
+      "titleEn": "Game Boy Advance SP Giratina Purple",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Giratina Purple: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Giratina Purple Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-giratina-purple-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-giratina-purple-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-giratina-purple-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-giratina-purple-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-goku",
+      "title": "Game Boy Advance SP Goku",
+      "titleEn": "Game Boy Advance SP Goku",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Goku: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Goku Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-goku-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-goku-01.webp",
+          "w": 864,
+          "h": 1184
+        },
+        {
+          "full": "./assets/projects/gba-sp-goku-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-goku-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-groudon",
+      "title": "Game Boy Advance SP Groudon",
+      "titleEn": "Game Boy Advance SP Groudon",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Groudon: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Groudon Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-groudon-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-groudon-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-groudon-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-groudon-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-hello-kitty",
+      "title": "Game Boy Advance SP Hello Kitty",
+      "titleEn": "Game Boy Advance SP Hello Kitty",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Hello Kitty: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Hello Kitty Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-hello-kitty-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-hello-kitty-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-hello-kitty-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-hello-kitty-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-kyogre",
+      "title": "Game Boy Advance SP Kyogre",
+      "titleEn": "Game Boy Advance SP Kyogre",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Kyogre: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Kyogre Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-kyogre-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-kyogre-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-kyogre-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-kyogre-02.webp",
+          "w": 1016,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-lugia-2-0",
+      "title": "Game Boy Advance SP Lugia 2.0",
+      "titleEn": "Game Boy Advance SP Lugia 2.0",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Lugia 2.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Lugia 2.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-lugia-2-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-2-0-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-lugia-2-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-2-0-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-lugia-3-0",
+      "title": "Game Boy Advance SP Lugia 3.0",
+      "titleEn": "Game Boy Advance SP Lugia 3.0",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Lugia 3.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Lugia 3.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-lugia-3-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-3-0-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-lugia-3-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-lugia-3-0-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-mewtwo",
+      "title": "Game Boy Advance SP Mewtwo",
+      "titleEn": "Game Boy Advance SP Mewtwo",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Mewtwo: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Mewtwo Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-mewtwo-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-mewtwo-01.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/gba-sp-mewtwo-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-mewtwo-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-mewtwo-2-0",
+      "title": "Game Boy Advance SP Mewtwo 2.0",
+      "titleEn": "Game Boy Advance SP Mewtwo 2.0",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Mewtwo 2.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Mewtwo 2.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-mewtwo-2-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-mewtwo-2-0-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-mewtwo-2-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-mewtwo-2-0-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-mewtwo-e-mew",
+      "title": "Game Boy Advance SP Mewtwo e Mew",
+      "titleEn": "Game Boy Advance SP Mewtwo e Mew",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Mewtwo e Mew: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Mewtwo e Mew Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-mewtwo-e-mew-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-mewtwo-e-mew-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-mewtwo-e-mew-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-mewtwo-e-mew-02.webp",
+          "w": 1280,
+          "h": 960
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-miles-morales",
+      "title": "Game Boy Advance SP Miles Morales",
+      "titleEn": "Game Boy Advance SP Miles Morales",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Miles Morales: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Miles Morales Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-miles-morales-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-miles-morales-01.webp",
+          "w": 960,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-miles-morales-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-miles-morales-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-pikachu",
+      "title": "Game Boy Advance SP Pikachu",
+      "titleEn": "Game Boy Advance SP Pikachu",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Pikachu: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Pikachu Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-pikachu-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-01.webp",
+          "w": 1280,
+          "h": 881
+        },
+        {
+          "full": "./assets/projects/gba-sp-pikachu-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-02.webp",
+          "w": 1280,
+          "h": 938
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-pikachu-deadpool",
+      "title": "Game Boy Advance SP Pikachu Deadpool",
+      "titleEn": "Game Boy Advance SP Pikachu Deadpool",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Pikachu Deadpool: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Pikachu Deadpool Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-pikachu-deadpool-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-deadpool-01.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/gba-sp-pikachu-deadpool-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-deadpool-02.webp",
+          "w": 1280,
+          "h": 960
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-pikachu-van-gogh",
+      "title": "Game Boy Advance SP Pikachu Van Gogh",
+      "titleEn": "Game Boy Advance SP Pikachu Van Gogh",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Pikachu Van Gogh: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Pikachu Van Gogh Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-pikachu-van-gogh-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-pikachu-van-gogh-01.webp",
+          "w": 1280,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-pokemon-halloween",
+      "title": "Game Boy Advance SP Pokemon Halloween",
+      "titleEn": "Game Boy Advance SP Pokemon Halloween",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Pokemon Halloween: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Pokemon Halloween Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-pokemon-halloween-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-pokemon-halloween-01.webp",
+          "w": 896,
+          "h": 1200
+        },
+        {
+          "full": "./assets/projects/gba-sp-pokemon-halloween-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-pokemon-halloween-02.webp",
+          "w": 896,
+          "h": 1200
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-principessa-mononoke",
+      "title": "Game Boy Advance SP Principessa Mononoke",
+      "titleEn": "Game Boy Advance SP Principessa Mononoke",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Principessa Mononoke: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Principessa Mononoke Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-principessa-mononoke-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-principessa-mononoke-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-principessa-mononoke-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-principessa-mononoke-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-rayquaza",
+      "title": "Game Boy Advance SP Rayquaza",
+      "titleEn": "Game Boy Advance SP Rayquaza",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Rayquaza: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Rayquaza Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-rayquaza-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-rayquaza-01.webp",
+          "w": 956,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-rayquaza-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-rayquaza-02.webp",
+          "w": 1280,
+          "h": 960
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-shiny-ho-oh",
+      "title": "Game Boy Advance SP Shiny Ho-Oh",
+      "titleEn": "Game Boy Advance SP Shiny Ho-Oh",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Shiny Ho-Oh: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Shiny Ho-Oh Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-shiny-ho-oh-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-shiny-ho-oh-01.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/gba-sp-shiny-ho-oh-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-shiny-ho-oh-02.webp",
+          "w": 1280,
+          "h": 956
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-squirtle",
+      "title": "Game Boy Advance SP Squirtle",
+      "titleEn": "Game Boy Advance SP Squirtle",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Squirtle: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Squirtle Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-squirtle-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-squirtle-01.webp",
+          "w": 911,
+          "h": 1080
+        },
+        {
+          "full": "./assets/projects/gba-sp-squirtle-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-squirtle-02.webp",
+          "w": 923,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-squirtle-2-0",
+      "title": "Game Boy Advance SP Squirtle 2.0",
+      "titleEn": "Game Boy Advance SP Squirtle 2.0",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Squirtle 2.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Squirtle 2.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-squirtle-2-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-squirtle-2-0-01.webp",
+          "w": 1080,
+          "h": 730
+        },
+        {
+          "full": "./assets/projects/gba-sp-squirtle-2-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-squirtle-2-0-02.webp",
+          "w": 1080,
+          "h": 708
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-squirtle-3-0",
+      "title": "Game Boy Advance SP Squirtle 3.0",
+      "titleEn": "Game Boy Advance SP Squirtle 3.0",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Squirtle 3.0: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Squirtle 3.0 Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-squirtle-3-0-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-squirtle-3-0-01.webp",
+          "w": 956,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-squirtle-3-0-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-squirtle-3-0-02.webp",
+          "w": 956,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-stitch",
+      "title": "Game Boy Advance SP Stitch",
+      "titleEn": "Game Boy Advance SP Stitch",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Stitch: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Stitch Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-stitch-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-stitch-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-stitch-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-stitch-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-suicune",
+      "title": "Game Boy Advance SP Suicune",
+      "titleEn": "Game Boy Advance SP Suicune",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Suicune: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Suicune Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-suicune-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-suicune-01.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "full": "./assets/projects/gba-sp-suicune-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-suicune-02.webp",
+          "w": 1280,
+          "h": 960
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-togekiss",
+      "title": "Game Boy Advance SP Togekiss",
+      "titleEn": "Game Boy Advance SP Togekiss",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Togekiss: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Togekiss Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-togekiss-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-togekiss-01.webp",
+          "w": 1280,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-togekiss-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-togekiss-02.webp",
+          "w": 1280,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-togepi",
+      "title": "Game Boy Advance SP Togepi",
+      "titleEn": "Game Boy Advance SP Togepi",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Togepi: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Togepi Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-togepi-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-togepi-01.webp",
+          "w": 1280,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-togepi-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-togepi-02.webp",
+          "w": 1280,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-turtwig",
+      "title": "Game Boy Advance SP Turtwig",
+      "titleEn": "Game Boy Advance SP Turtwig",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Turtwig: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Turtwig Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-turtwig-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-turtwig-01.webp",
+          "w": 956,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/gba-sp-turtwig-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-turtwig-02.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gba-sp-venusaur",
+      "title": "Game Boy Advance SP Venusaur",
+      "titleEn": "Game Boy Advance SP Venusaur",
+      "category": "gba-sp",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/gba-sp",
+      "isCustomDm": false,
+      "description": "Game Boy Advance SP custom a tema Venusaur: scocca dedicata, schermo IPS ad alta luminosità e tasti coordinati.",
+      "descriptionEn": "Custom Venusaur Game Boy Advance SP build with themed shell, high-brightness IPS display and matching buttons.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-sp-venusaur-01.webp",
+          "thumb": "./assets/thumbs/gba-sp-venusaur-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/gba-sp-venusaur-02.webp",
+          "thumb": "./assets/thumbs/gba-sp-venusaur-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "gba-blastoise",
+      "title": "Game Boy Advance Blastoise",
+      "titleEn": "Game Boy Advance Blastoise",
+      "category": "gba",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/game-boy-advance",
+      "isCustomDm": false,
+      "description": "Game Boy Advance custom a tema Blastoise con schermo IPS laminato, scocca personalizzata e controlli revisionati.",
+      "descriptionEn": "Custom Blastoise Game Boy Advance build featuring a laminated IPS screen, custom shell and serviced controls.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-blastoise-01.webp",
+          "thumb": "./assets/thumbs/gba-blastoise-01.webp",
+          "w": 912,
+          "h": 1168
+        }
+      ]
+    },
+    {
+      "slug": "gba-blu",
+      "title": "Game Boy Advance Blu",
+      "titleEn": "Game Boy Advance Blu",
+      "category": "gba",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/game-boy-advance",
+      "isCustomDm": false,
+      "description": "Game Boy Advance custom a tema Blu con schermo IPS laminato, scocca personalizzata e controlli revisionati.",
+      "descriptionEn": "Custom Blu Game Boy Advance build featuring a laminated IPS screen, custom shell and serviced controls.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-blu-01.webp",
+          "thumb": "./assets/thumbs/gba-blu-01.webp",
+          "w": 838,
+          "h": 1080
+        },
+        {
+          "full": "./assets/projects/gba-blu-02.webp",
+          "thumb": "./assets/thumbs/gba-blu-02.webp",
+          "w": 872,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "slug": "gba-gengar",
+      "title": "Game Boy Advance Gengar",
+      "titleEn": "Game Boy Advance Gengar",
+      "category": "gba",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/game-boy-advance",
+      "isCustomDm": false,
+      "description": "Game Boy Advance custom a tema Gengar con schermo IPS laminato, scocca personalizzata e controlli revisionati.",
+      "descriptionEn": "Custom Gengar Game Boy Advance build featuring a laminated IPS screen, custom shell and serviced controls.",
+      "photos": [
+        {
+          "full": "./assets/projects/gba-gengar-01.webp",
+          "thumb": "./assets/thumbs/gba-gengar-01.webp",
+          "w": 960,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "gbc-rosa",
+      "title": "Game Boy Color Rosa",
+      "titleEn": "Game Boy Color Rosa",
+      "category": "gbc",
+      "featured": false,
+      "configUrl": "https://configuratore-five.vercel.app/console/game-boy-color",
+      "isCustomDm": false,
+      "description": "Game Boy Color custom Rosa: display retroilluminato ad alta nitidezza, scocca curata e audio testato.",
+      "descriptionEn": "Custom Rosa Game Boy Color with backlit display, custom shell and fully tested audio.",
+      "photos": [
+        {
+          "full": "./assets/projects/gbc-rosa-01.webp",
+          "thumb": "./assets/thumbs/gbc-rosa-01.webp",
+          "w": 810,
+          "h": 1080
+        },
+        {
+          "full": "./assets/projects/gbc-rosa-02.webp",
+          "thumb": "./assets/thumbs/gbc-rosa-02.webp",
+          "w": 810,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "slug": "custodia-3d-gba",
+      "title": "Custodia 3D Game Boy Advance",
+      "titleEn": "3D Game Boy Advance Case",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Custodia rigida su misura in stampa 3D per Game Boy Advance originale, leggera e resistente agli urti.",
+      "descriptionEn": "Custom-fitted 3D-printed protective case for the original Game Boy Advance.",
+      "photos": [
+        {
+          "full": "./assets/projects/custodia-3d-gba-01.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-01.webp",
+          "w": 1280,
+          "h": 800
+        },
+        {
+          "full": "./assets/projects/custodia-3d-gba-02.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-02.webp",
+          "w": 1280,
+          "h": 800
+        }
+      ]
+    },
+    {
+      "slug": "custodia-3d-gbc",
+      "title": "Custodia 3D Game Boy Color",
+      "titleEn": "3D Game Boy Color Case",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Custodia protettiva in stampa 3D sagomata per Game Boy Color, rifinita per esporre e trasportare la console.",
+      "descriptionEn": "3D-printed protective shell case tailored to carry and protect Game Boy Color.",
+      "photos": [
+        {
+          "full": "./assets/projects/custodia-3d-gbc-01.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gbc-01.webp",
+          "w": 965,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/custodia-3d-gbc-02.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gbc-02.webp",
+          "w": 965,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "custodia-3d-gba-sp-venusaur",
+      "title": "Custodia 3D GBA SP Venusaur",
+      "titleEn": "Venusaur 3D GBA SP Case",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Custodia rigida in stampa 3D a tema Venusaur con rilievi multicolore e chiusura precisa per GBA SP.",
+      "descriptionEn": "Venusaur-themed 3D-printed hard shell case with multi-color relief details for GBA SP.",
+      "photos": [
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-venusaur-01.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-venusaur-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-venusaur-02.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-venusaur-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "custodia-3d-gba-sp",
+      "title": "Custodia 3D Protettiva GBA SP",
+      "titleEn": "Protective 3D GBA SP Case",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Custodia rigida da viaggio in stampa 3D con inserto interno sagomato per proteggere il tuo GBA SP.",
+      "descriptionEn": "Rigid 3D-printed travel case with precision-molded interior for Game Boy Advance SP.",
+      "photos": [
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-01.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-01.webp",
+          "w": 1280,
+          "h": 794
+        },
+        {
+          "full": "./assets/projects/custodia-3d-gba-sp-02.webp",
+          "thumb": "./assets/thumbs/custodia-3d-gba-sp-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "grip-ergonomico-gba-sp",
+      "title": "Grip Ergonomico 3D GBA SP",
+      "titleEn": "Ergonomic 3D Grip for GBA SP",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Impugnatura ergonomica stampata in 3D per lunghe sessioni su Game Boy Advance SP senza affaticare le mani.",
+      "descriptionEn": "3D-printed ergonomic grip designed for comfortable long play sessions on Game Boy Advance SP.",
+      "photos": [
+        {
+          "full": "./assets/projects/grip-ergonomico-gba-sp-01.webp",
+          "thumb": "./assets/thumbs/grip-ergonomico-gba-sp-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/grip-ergonomico-gba-sp-02.webp",
+          "thumb": "./assets/thumbs/grip-ergonomico-gba-sp-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "cabinato-arcade-spiderman",
+      "title": "Mini Cabinato Arcade Spider-Man",
+      "titleEn": "Spider-Man Mini Arcade Cabinet",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Mini cabinato arcade decorativo stampato in 3D a tema Spider-Man, progettato per scrivania o collezione retro.",
+      "descriptionEn": "Decorative 3D-printed Spider-Man mini arcade cabinet built for retro desk setups.",
+      "photos": [
+        {
+          "full": "./assets/projects/cabinato-arcade-spiderman-01.webp",
+          "thumb": "./assets/thumbs/cabinato-arcade-spiderman-01.webp",
+          "w": 1280,
+          "h": 698
+        },
+        {
+          "full": "./assets/projects/cabinato-arcade-spiderman-02.webp",
+          "thumb": "./assets/thumbs/cabinato-arcade-spiderman-02.webp",
+          "w": 1280,
+          "h": 1214
+        }
+      ]
+    },
+    {
+      "slug": "portachiavi-gba-sp",
+      "title": "Portachiavi Mini GBA SP 3D",
+      "titleEn": "3D Mini GBA SP Keychains",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Mini repliche portachiavi stampate in 3D ispirate al Game Boy Advance SP, personalizzabili nei colori e nei temi.",
+      "descriptionEn": "3D-printed miniature GBA SP keychains customizable in shell colors and themes.",
+      "photos": [
+        {
+          "full": "./assets/projects/portachiavi-gba-sp-01.webp",
+          "thumb": "./assets/thumbs/portachiavi-gba-sp-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/portachiavi-gba-sp-02.webp",
+          "thumb": "./assets/thumbs/portachiavi-gba-sp-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "stand-espositivo-gba-sp",
+      "title": "Stand Espositivo 3D GBA SP",
+      "titleEn": "3D Display Stand for GBA SP",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Supporto da scrivania/vetrina stampato in 3D con inclinazione ideale per esporre Game Boy Advance SP.",
+      "descriptionEn": "3D-printed desk and shelf display stand angled to showcase your Game Boy Advance SP.",
+      "photos": [
+        {
+          "full": "./assets/projects/stand-espositivo-gba-sp-01.webp",
+          "thumb": "./assets/thumbs/stand-espositivo-gba-sp-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/stand-espositivo-gba-sp-02.webp",
+          "thumb": "./assets/thumbs/stand-espositivo-gba-sp-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "stand-porta-cartucce",
+      "title": "Stand Porta Cartucce Game Boy",
+      "titleEn": "Game Boy Cartridge Display Stand",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Espositore a gradini stampato in 3D per organizzare e valorizzare le cartucce Game Boy, GBC e GBA.",
+      "descriptionEn": "Stepped 3D-printed organizer rack to display Game Boy, GBC and GBA cartridges.",
+      "photos": [
+        {
+          "full": "./assets/projects/stand-porta-cartucce-01.webp",
+          "thumb": "./assets/thumbs/stand-porta-cartucce-01.webp",
+          "w": 1280,
+          "h": 853
+        },
+        {
+          "full": "./assets/projects/stand-porta-cartucce-02.webp",
+          "thumb": "./assets/thumbs/stand-porta-cartucce-02.webp",
+          "w": 1280,
+          "h": 853
+        }
+      ]
+    },
+    {
+      "slug": "web-shooters-tasm2",
+      "title": "Web Shooters TASM2 3D",
+      "titleEn": "TASM2 3D Web Shooters",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Replica cosplay ed esposizione dei Web Shooters TASM2 stampata in 3D e rifinita con dettagli meccanici.",
+      "descriptionEn": "3D-printed TASM2 Web Shooters cosplay & display prop with crisp mechanical detailing.",
+      "photos": [
+        {
+          "full": "./assets/projects/web-shooters-tasm2-01.webp",
+          "thumb": "./assets/thumbs/web-shooters-tasm2-01.webp",
+          "w": 956,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/web-shooters-tasm2-02.webp",
+          "thumb": "./assets/thumbs/web-shooters-tasm2-02.webp",
+          "w": 1280,
+          "h": 956
+        }
+      ]
+    },
+    {
+      "slug": "zaino-3d-batman",
+      "title": "Zaino Minifigure 3D Batman",
+      "titleEn": "3D Batman Mini Backpack",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Mini zaino da collezione stampato in 3D a tema Batman con finitura scura satinata e logo in rilievo.",
+      "descriptionEn": "Collectible 3D-printed Batman mini backpack with satin dark finish and raised emblem.",
+      "photos": [
+        {
+          "full": "./assets/projects/zaino-3d-batman-01.webp",
+          "thumb": "./assets/thumbs/zaino-3d-batman-01.webp",
+          "w": 1280,
+          "h": 956
+        },
+        {
+          "full": "./assets/projects/zaino-3d-batman-02.webp",
+          "thumb": "./assets/thumbs/zaino-3d-batman-02.webp",
+          "w": 1104,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "zaino-3d-gta-6",
+      "title": "Zaino Minifigure 3D GTA 6",
+      "titleEn": "3D GTA 6 Mini Backpack",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Accessorio da scrivania stampato in 3D a tema GTA 6 Vice City, realizzato con finitura multicolore.",
+      "descriptionEn": "Multi-color 3D-printed GTA 6 themed mini display backpack.",
+      "photos": [
+        {
+          "full": "./assets/projects/zaino-3d-gta-6-01.webp",
+          "thumb": "./assets/thumbs/zaino-3d-gta-6-01.webp",
+          "w": 1104,
+          "h": 1280
+        },
+        {
+          "full": "./assets/projects/zaino-3d-gta-6-02.webp",
+          "thumb": "./assets/thumbs/zaino-3d-gta-6-02.webp",
+          "w": 1104,
+          "h": 1280
+        }
+      ]
+    },
+    {
+      "slug": "zaino-3d-spiderman",
+      "title": "Zaino Minifigure 3D Spider-Man",
+      "titleEn": "3D Spider-Man Mini Backpack",
+      "category": "3d",
+      "featured": false,
+      "configUrl": "https://ig.me/m/retroavia_",
+      "isCustomDm": true,
+      "description": "Mini zaino da collezione stampato in 3D a tema Spider-Man con dettagli bicolore e rilievi precisi.",
+      "descriptionEn": "Collectible 3D-printed Spider-Man mini backpack with sharp relief details.",
+      "photos": [
+        {
+          "full": "./assets/projects/zaino-3d-spiderman-01.webp",
+          "thumb": "./assets/thumbs/zaino-3d-spiderman-01.webp",
+          "w": 896,
+          "h": 1195
+        },
+        {
+          "full": "./assets/projects/zaino-3d-spiderman-02.webp",
+          "thumb": "./assets/thumbs/zaino-3d-spiderman-02.webp",
+          "w": 956,
+          "h": 1280
+        }
+      ]
+    }
+  ]
+}
