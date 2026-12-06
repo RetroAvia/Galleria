@@ -1,14 +1,14 @@
 /* RetroAvia Galleria — Aligned 1:1 with RetroAvia crimson/brass dark design system */
 :root {
-  --page: #120e0c;
-  --surface: #1c1613;
-  --surface-2: #271e19;
-  --border: #3a2c22;
-  --ink: #f6efe4;
-  --ink-muted: #b9a996;
-  --primary: #c1272d;
-  --primary-hover: #a41f24;
-  --accent: #e8b04b;
+  --page: #080606;
+  --surface: #181311;
+  --surface-2: #241d18;
+  --border: rgba(242, 188, 82, 0.24);
+  --ink: #fcf7f0;
+  --ink-muted: #d2c4b4;
+  --primary: #d92d34;
+  --primary-hover: #b82329;
+  --accent: #f2bc52;
   --accent-ink: #2a1d04;
   --gradient: linear-gradient(90deg, #c1272d, #e8b04b);
   --gradient-diag: linear-gradient(135deg, #c1272d, #e8b04b);
@@ -36,8 +36,9 @@ body {
   min-height: 100vh;
   background-color: var(--page);
   background-image:
-    radial-gradient(60rem 30rem at 15% -8%, rgba(193, 39, 45, 0.16), transparent),
-    radial-gradient(50rem 26rem at 108% 12%, rgba(232, 176, 75, 0.12), transparent);
+    radial-gradient(56rem 28rem at 50% -6%, rgba(255, 224, 175, 0.085), transparent),
+    radial-gradient(64rem 34rem at 15% -8%, rgba(217, 45, 52, 0.24), transparent),
+    radial-gradient(54rem 30rem at 108% 12%, rgba(242, 188, 82, 0.18), transparent);
   background-repeat: no-repeat;
   color: var(--ink);
   font-family: var(--font-sans);
@@ -425,8 +426,12 @@ img {
   padding: 0.55rem 1rem;
   border-radius: 1rem;
   border: 1px solid var(--border);
-  background: var(--surface);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  background:
+    linear-gradient(180deg, rgba(255, 232, 198, 0.05) 0%, rgba(255, 232, 198, 0) 45%),
+    var(--surface);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 204, 0.16),
+    0 14px 32px -12px rgba(0, 0, 0, 0.9);
 }
 
 .stat-value {
@@ -638,10 +643,14 @@ img {
   border-radius: 1.35rem;
   overflow: hidden;
   border: 1px solid var(--border);
-  background: var(--surface);
+  background:
+    linear-gradient(180deg, rgba(255, 232, 198, 0.055) 0%, rgba(255, 232, 198, 0) 45%),
+    var(--surface);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.06),
-    0 18px 34px -20px rgba(0, 0, 0, 0.8);
+    inset 0 1px 0 rgba(255, 236, 204, 0.17),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.55),
+    0 24px 52px -14px rgba(0, 0, 0, 0.94),
+    0 0 0 1px rgba(242, 188, 82, 0.07);
   transition: transform 0.22s ease-out, border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
@@ -652,7 +661,7 @@ img {
   pointer-events: none;
   z-index: 4;
   opacity: 0;
-  background: radial-gradient(280px circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(232, 176, 75, 0.14), transparent 65%);
+  background: radial-gradient(280px circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(242, 188, 82, 0.18), transparent 65%);
   transition: opacity 0.25s ease;
 }
 
@@ -661,11 +670,13 @@ img {
 }
 
 .project-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(193, 39, 45, 0.65);
+  transform: translateY(-6px);
+  border-color: rgba(242, 188, 82, 0.62);
   box-shadow:
-    inset 0 1px 0 rgba(232, 176, 75, 0.22),
-    0 24px 44px -18px rgba(193, 39, 45, 0.24);
+    inset 0 1px 0 rgba(255, 236, 204, 0.28),
+    0 32px 64px -14px rgba(0, 0, 0, 0.96),
+    0 0 32px -6px rgba(242, 188, 82, 0.28),
+    0 0 24px -8px rgba(217, 45, 52, 0.32);
 }
 
 .project-card {
@@ -848,7 +859,12 @@ img {
   border-radius: 1.5rem;
   border: 1px solid var(--border);
   padding: 2rem;
-  background: linear-gradient(135deg, rgba(193, 39, 45, 0.14), rgba(232, 176, 75, 0.08));
+  background:
+    linear-gradient(135deg, rgba(217, 45, 52, 0.18), rgba(242, 188, 82, 0.1)),
+    var(--surface);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 204, 0.18),
+    0 24px 52px -14px rgba(0, 0, 0, 0.94);
 }
 
 .footer-cta-glow {
@@ -963,7 +979,9 @@ img {
   border: 1px solid var(--border);
   background: var(--surface);
   padding: 1.25rem;
-  box-shadow: 0 32px 64px -12px rgba(0, 0, 0, 0.85);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 204, 0.18),
+    0 36px 76px -12px rgba(0, 0, 0, 0.95);
 }
 
 .lb-close {
@@ -1335,16 +1353,16 @@ img {
   inset: 0;
   border-radius: 1.15rem;
   overflow: hidden;
-  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  border: 1.5px solid rgba(255, 236, 204, 0.22);
   background: var(--page);
-  box-shadow: 0 26px 55px rgba(0, 0, 0, 0.85);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.92);
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, border-color 0.3s ease;
   cursor: pointer;
 }
 
 .cf-card.is-center {
-  border-color: rgba(232, 176, 75, 0.65);
-  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.9), 0 0 32px rgba(232, 176, 75, 0.25);
+  border-color: rgba(242, 188, 82, 0.72);
+  box-shadow: 0 32px 72px rgba(0, 0, 0, 0.95), 0 0 36px rgba(242, 188, 82, 0.32);
 }
 
 .cf-card img {
