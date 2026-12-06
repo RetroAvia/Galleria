@@ -549,13 +549,33 @@
 
   async function init() {
     $('#footer-year').textContent = String(new Date().getFullYear());
+    const isEmbedded = new URLSearchParams(window.location.search).get('embed') === '1';
+    if (isEmbedded) document.body.classList.add('is-embedded');
     applyStaticI18n();
 
-    window.addEventListener('scroll', () => {
-      if (!scrollProgress) return;
+    const galScrollTop = $('#gal-scroll-top');
+    const galScrollRing = $('#gal-scroll-ring');
+    const ringCircumference = 119.38;
+    const updateGalScroll = () => {
+      const y = window.scrollY;
       const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      scrollProgress.style.width = `${Math.min(100, (window.scrollY / max) * 100).toFixed(2)}%`;
-    }, { passive: true });
+      const pct = Math.min(1, Math.max(0, y / max));
+      if (scrollProgress) scrollProgress.style.width = `${(pct * 100).toFixed(2)}%`;
+      if (galScrollTop) galScrollTop.hidden = y < 280;
+      if (galScrollRing) galScrollRing.style.strokeDashoffset = String((ringCircumference * (1 - pct)).toFixed(2));
+    };
+    window.addEventListener('scroll', updateGalScroll, { passive: true });
+    updateGalScroll();
+    galScrollTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    $('#lb-config-cta')?.addEventListener('click', (e) => {
+      if (!isEmbedded || window.parent === window) return;
+      const href = $('#lb-config-cta')?.getAttribute('href') || '';
+      if (href.startsWith('https://configuratore-five.vercel.app')) {
+        e.preventDefault();
+        window.parent.postMessage({ type: 'retroavia:openStudio', url: href }, 'https://retroavia.github.io');
+      }
+    });
 
     $('#lang-toggle').addEventListener('click', () => {
       lang = lang === 'it' ? 'en' : 'it';
