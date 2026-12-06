@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -283,45 +283,53 @@
       <div id="lb-thumbs" class="lb-thumbs" aria-label="Miniature progetto"></div>
 
       <div class="lb-meta">
-        <div class="lb-text">
+        <div class="lb-meta-top">
           <div class="lb-badges">
             <span id="lb-cat" class="card-cat">Casio Custom</span>
             <span id="lb-featured" class="card-featured" hidden>Featured</span>
-            <div class="lb-project-nav">
-              <button type="button" id="lb-proj-prev" class="lb-proj-btn" aria-label="Progetto precedente" data-i18n="lightbox.prevProj">← Progetto prec.</button>
-              <button type="button" id="lb-proj-next" class="lb-proj-btn" aria-label="Progetto successivo" data-i18n="lightbox.nextProj">Progetto succ. →</button>
-            </div>
           </div>
+          <div class="lb-project-nav">
+            <button type="button" id="lb-proj-prev" class="lb-proj-btn" aria-label="Progetto precedente" data-i18n="lightbox.prevProj">← Prec.</button>
+            <button type="button" id="lb-proj-next" class="lb-proj-btn" aria-label="Progetto successivo" data-i18n="lightbox.nextProj">Succ. →</button>
+          </div>
+        </div>
+
+        <div class="lb-text">
           <h2 id="lb-title">Titolo</h2>
           <p id="lb-desc" class="lb-desc"></p>
         </div>
 
-        <div class="lb-actions">
-          <button type="button" id="lb-fav-btn" class="btn-icon-pill" aria-pressed="false" aria-label="Salva nei preferiti">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-            <span id="lb-fav-label" data-i18n="fav.save">Salva</span>
-          </button>
-          <button type="button" id="lb-copy-link" class="btn-icon-pill" aria-label="Copia link progetto">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            <span data-i18n="lightbox.share">Link</span>
-          </button>
-          <a id="lb-config-cta" href="https://configuratore-five.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">
-            <span id="lb-config-label">Personalizza questo modello</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12h14" />
-              <path d="m12 5 7 7-7 7" />
-            </svg>
-          </a>
-          <a id="lb-dm-cta" href="https://ig.me/m/retroavia_" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-            <span data-i18n="lightbox.askDm">Chiedi su Instagram</span>
-          </a>
+        <div class="lb-actions-bar">
+          <div class="lb-actions-util">
+            <button type="button" id="lb-fav-btn" class="btn-icon-pill" aria-pressed="false" aria-label="Salva nei preferiti">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              <span id="lb-fav-label" data-i18n="fav.save">Salva</span>
+            </button>
+            <button type="button" id="lb-copy-link" class="btn-icon-pill" aria-label="Copia link progetto">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              <span data-i18n="lightbox.share">Link</span>
+            </button>
+          </div>
+          <div class="lb-actions-primary">
+            <a id="lb-config-cta" href="https://configuratore-five.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <span id="lb-config-label">Personalizza questo modello</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a id="lb-dm-cta" href="https://ig.me/m/retroavia_" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <span data-i18n="lightbox.askDm">Chiedi su Instagram</span>
+            </a>
+          </div>
         </div>
+        <p class="lb-kbd-hint" data-i18n="lightbox.kbdHint">← → cambia foto · Shift + ← → cambia progetto · Esc chiudi</p>
       </div>
     </div>
   </div>
 
   <div id="galleria-toast" class="galleria-toast glass-surface" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=2" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>

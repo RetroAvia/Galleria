@@ -41,10 +41,11 @@
       'lightbox.request3d': 'Scrivimi su Instagram',
       'lightbox.slideshowStart': 'Slideshow',
       'lightbox.slideshowStop': 'Pausa',
-      'lightbox.prevProj': '← Progetto prec.',
-      'lightbox.nextProj': 'Progetto succ. →',
+      'lightbox.prevProj': '← Prec.',
+      'lightbox.nextProj': 'Succ. →',
       'lightbox.share': 'Link',
       'lightbox.linkCopied': 'Link diretto copiato!',
+      'lightbox.kbdHint': '← → cambia foto · Shift + ← → cambia progetto · Esc chiudi',
       allLabel: 'Tutti',
       featuredBadge: 'In evidenza',
       searchPlaceholder: 'Cerca tema, modello o personaggio (es. Gengar, Casio, Zelda)...',
@@ -92,10 +93,11 @@
       'lightbox.request3d': 'Message on Instagram',
       'lightbox.slideshowStart': 'Slideshow',
       'lightbox.slideshowStop': 'Pause',
-      'lightbox.prevProj': '← Prev project',
-      'lightbox.nextProj': 'Next project →',
+      'lightbox.prevProj': '← Prev',
+      'lightbox.nextProj': 'Next →',
       'lightbox.share': 'Share',
       'lightbox.linkCopied': 'Direct project link copied!',
+      'lightbox.kbdHint': '← → change photo · Shift + ← → switch project · Esc close',
       allLabel: 'All',
       featuredBadge: 'Featured',
       searchPlaceholder: 'Search theme, model, or character (e.g. Gengar, Casio, Zelda)...',
@@ -177,7 +179,7 @@
 
   function animateCounter(el, target) {
     if (!el) return;
-    if (prefersReduced || target <= 0) {
+    if (target <= 0) {
       el.textContent = String(target);
       return;
     }
@@ -249,7 +251,7 @@
   }
 
   function attachCardTilt(card) {
-    if (!canHoverTilt || prefersReduced) return;
+    if (!canHoverTilt) return;
     card.addEventListener('pointermove', (e) => {
       const rect = card.getBoundingClientRect();
       const px = (e.clientX - rect.left) / rect.width;
@@ -357,9 +359,10 @@
     if (filteredList.length === 0) return;
 
     const frag = document.createDocumentFragment();
-    filteredList.forEach((proj) => {
+    filteredList.forEach((proj, idx) => {
       const card = document.createElement('article');
       card.className = `project-card${viewMode === 'mosaic' && proj.featured ? ' is-featured-tile' : ''}`;
+      card.style.setProperty('--card-delay', `${Math.min(idx, 12) * 28}ms`);
       card.setAttribute('role', 'button');
       card.setAttribute('tabindex', '0');
 
@@ -692,13 +695,11 @@
         }
       }
       paintGalCanvas();
-      if (!prefersReduced) {
-        function loopGal() {
-          paintGalCanvas();
-          requestAnimationFrame(loopGal);
-        }
+      function loopGal() {
+        paintGalCanvas();
         requestAnimationFrame(loopGal);
       }
+      requestAnimationFrame(loopGal);
     }
 
     $('#random-btn')?.addEventListener('click', () => {
@@ -734,6 +735,8 @@
     document.addEventListener('keydown', (e) => {
       if ($('#lightbox').hidden) return;
       if (e.key === 'Escape') closeLightbox();
+      else if (e.shiftKey && e.key === 'ArrowLeft') { e.preventDefault(); stepProject(-1); }
+      else if (e.shiftKey && e.key === 'ArrowRight') { e.preventDefault(); stepProject(1); }
       else if (e.key === 'ArrowLeft') { stopSlideshow(); stepPhoto(-1); }
       else if (e.key === 'ArrowRight') { stopSlideshow(); stepPhoto(1); }
     });
