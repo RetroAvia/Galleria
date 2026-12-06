@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RetroAvia Galleria — Lavori Custom: Casio, Game Boy &amp; Stampa 3D</title>
-  <meta name="description" content="Esplora l'archivio completo delle creazioni RetroAvia: orologi Casio personalizzati, Game Boy Advance SP, GBC, GBA, Nintendo DSi e oggetti in stampa 3D realizzati su misura." />
+  <title>RetroAvia Galleria — Archivio Collezionistico: Casio, Game Boy &amp; Stampa 3D</title>
+  <meta name="description" content="Esplora l'archivio fotografico amatoriale delle creazioni RetroAvia: orologi Casio mod, Game Boy Advance SP, GBC, GBA, Nintendo DSi ed esemplari in stampa 3D." />
   <meta name="theme-color" content="#120e0c" />
   <meta name="color-scheme" content="dark" />
 
@@ -25,10 +25,11 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <a href="#main-content" class="skip-link" data-i18n="skip">Vai alla galleria</a>
 
   <header class="site-header glass-surface">
@@ -41,7 +42,7 @@
       <nav class="main-nav" aria-label="Navigazione principale">
         <a href="https://retroavia.github.io/RetroAvia/" class="nav-link" data-i18n="nav.home">Home</a>
         <a href="https://configuratore-five.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-link nav-link--lab" data-i18n="nav.lab">
-          Configuratore
+          Sandbox 2D
         </a>
         <a href="https://thedarkchronicles.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-link" data-i18n="nav.game">The Dark Chronicles</a>
       </nav>
@@ -86,16 +87,17 @@
       <div class="container hero-inner">
         <div class="eyebrow">
           <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span data-i18n="hero.eyebrow">Archivio completo dal laboratorio · Zero filtri</span>
+          <span data-i18n="hero.eyebrow">Archivio hobbistico dal banco · Foto senza filtri</span>
         </div>
 
         <h1 class="hero-title">
           <span data-i18n="hero.titlePrefix">Ogni creazione</span>
-          <span class="gradient-text" data-i18n="hero.titleHighlight">nata su misura</span>
+          <span class="gradient-text text-shimmer" data-i18n="hero.titleHighlight">nata per passione</span>
+          <span class="serif-flourish" data-i18n="hero.titleFlourish">al banco</span>
         </h1>
 
         <p class="hero-subtitle" data-i18n="hero.subtitle">
-          Sfoglia tutte le foto reali di orologi Casio custom, console Game Boy IPS, Nintendo DSi ed esemplari in stampa 3D realizzati per la community RetroAvia.
+          Sfoglia tutte le foto reali di orologi Casio mod, restauri Game Boy IPS, Nintendo DSi ed esemplari in stampa 3D realizzati nel tempo libero per la community RetroAvia.
         </p>
 
         <div class="stats-bar" aria-label="Statistiche archivio">
@@ -132,9 +134,17 @@
             </button>
           </label>
 
-          <div class="sort-group">
-            <button type="button" class="sort-btn is-active" data-sort="featured" data-i18n="sort.featured">In evidenza</button>
-            <button type="button" class="sort-btn" data-sort="alpha" data-i18n="sort.alpha">A – Z</button>
+          <div class="controls-actions">
+            <div class="sort-group">
+              <button type="button" class="sort-btn is-active" data-sort="featured" data-i18n="sort.featured">In evidenza</button>
+              <button type="button" class="sort-btn" data-sort="alpha" data-i18n="sort.alpha">A – Z</button>
+            </div>
+            <button type="button" id="random-btn" class="random-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+              </svg>
+              <span data-i18n="random.btn">Sorprendimi!</span>
+            </button>
           </div>
         </div>
 
@@ -173,12 +183,12 @@
             <div>
               <p class="footer-eyebrow" data-i18n="footer.eyebrow">Hai già visto qualcosa che ti ispira?</p>
               <h2>RetroAvia Lab</h2>
-              <p class="footer-sub" data-i18n="footer.sub">Carica una tua immagine, scegli scocca e opzioni e vedi subito il preventivo nel Configuratore.</p>
+              <p class="footer-sub" data-i18n="footer.sub">Carica una tua immagine, esplora scocche e bozze 3D e genera il render nel Sandbox 2D gratuito.</p>
             </div>
           </div>
           <div class="footer-actions">
-            <a href="https://configuratore-five.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="footer.ctaConfig">Apri il Configuratore</a>
-            <a href="https://ig.me/m/retroavia_" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-i18n="footer.ctaDm">Scrivici su Instagram</a>
+            <a href="https://configuratore-five.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="footer.ctaConfig">Apri Sandbox 2D</a>
+            <a href="https://ig.me/m/retroavia_" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-i18n="footer.ctaDm">Parliamone su Instagram</a>
           </div>
         </div>
       </div>
@@ -186,7 +196,7 @@
       <nav class="footer-links" aria-label="Ecosistema RetroAvia">
         <a href="https://retroavia.github.io/RetroAvia/" data-i18n="nav.home">Home</a>
         <span>•</span>
-        <a href="https://configuratore-five.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="nav.lab">Configuratore</a>
+        <a href="https://configuratore-five.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="nav.lab">Sandbox 2D</a>
         <span>•</span>
         <a href="https://thedarkchronicles.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="nav.game">The Dark Chronicles</a>
         <span>•</span>
@@ -197,6 +207,7 @@
         <a href="mailto:retroaviaofficial@gmail.com">retroaviaofficial@gmail.com</a>
       </nav>
 
+      <p class="footer-copy" data-i18n="footer.hobbyNote">Portfolio fotografico amatoriale — nessuna attività commerciale o vendita diretta su questo sito.</p>
       <p class="footer-copy">© <span id="footer-year">2026</span> RetroAvia · @retroavia_</p>
     </div>
   </footer>
@@ -227,7 +238,13 @@
           </svg>
         </button>
 
-        <span id="lb-photo-counter" class="lb-counter">1 / 1</span>
+        <div class="lb-counter-bar">
+          <button type="button" id="lb-slideshow" class="lb-slideshow-btn" hidden>
+            <span class="lb-play-dot" aria-hidden="true"></span>
+            <span id="lb-slideshow-label" data-i18n="lightbox.slideshowStart">Slideshow</span>
+          </button>
+          <span id="lb-photo-counter" class="lb-counter">1 / 1</span>
+        </div>
       </div>
 
       <div id="lb-thumbs" class="lb-thumbs" aria-label="Miniature progetto"></div>

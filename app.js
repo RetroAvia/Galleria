@@ -5,28 +5,33 @@
     it: {
       skip: 'Vai alla galleria',
       'nav.home': 'Home',
-      'nav.lab': 'Configuratore',
+      'nav.lab': 'Sandbox 2D',
       'nav.game': 'The Dark Chronicles',
-      'hero.eyebrow': 'Archivio completo dal laboratorio · Zero filtri',
+      'hero.eyebrow': 'Archivio hobbistico dal banco · Foto senza filtri',
       'hero.titlePrefix': 'Ogni creazione',
-      'hero.titleHighlight': 'nata su misura',
+      'hero.titleHighlight': 'nata per passione',
+      'hero.titleFlourish': 'al banco',
       'hero.subtitle':
-        'Sfoglia tutte le foto reali di orologi Casio custom, console Game Boy IPS, Nintendo DSi ed esemplari in stampa 3D realizzati per la community RetroAvia.',
+        'Sfoglia tutte le foto reali di orologi Casio mod, restauri Game Boy IPS, Nintendo DSi ed esemplari in stampa 3D realizzati nel tempo libero per la community RetroAvia.',
       'stats.projects': 'Progetti',
       'stats.photos': 'Foto reali',
       'stats.categories': 'Categorie',
       'sort.featured': 'In evidenza',
       'sort.alpha': 'A – Z',
+      'random.btn': 'Sorprendimi!',
       'empty.title': 'Nessun progetto corrisponde alla ricerca',
       'empty.desc': 'Prova un altro termine oppure azzera i filtri per esplorare tutta la collezione.',
       'empty.reset': 'Mostra tutti i progetti',
       'footer.eyebrow': 'Hai già visto qualcosa che ti ispira?',
-      'footer.sub': 'Carica una tua immagine, scegli scocca e opzioni e vedi subito il preventivo nel Configuratore.',
-      'footer.ctaConfig': 'Apri il Configuratore',
-      'footer.ctaDm': 'Scrivici su Instagram',
-      'lightbox.askDm': 'Chiedi su Instagram',
-      'lightbox.customize': 'Personalizza questo modello',
-      'lightbox.request3d': 'Richiedi realizzazione',
+      'footer.sub': 'Carica una tua immagine, esplora scocche e bozze 3D e genera il render nel Sandbox 2D gratuito.',
+      'footer.ctaConfig': 'Apri Sandbox 2D',
+      'footer.ctaDm': 'Parliamone su Instagram',
+      'footer.hobbyNote': 'Portfolio fotografico amatoriale — nessuna attività commerciale o vendita diretta su questo sito.',
+      'lightbox.askDm': 'Parliamone su Instagram',
+      'lightbox.customize': 'Prova nel Sandbox 2D',
+      'lightbox.request3d': 'Scrivimi su Instagram',
+      'lightbox.slideshowStart': 'Slideshow',
+      'lightbox.slideshowStop': 'Pausa',
       allLabel: 'Tutti',
       featuredBadge: 'In evidenza',
       searchPlaceholder: 'Cerca tema, modello o personaggio (es. Gengar, Casio, Zelda)...',
@@ -38,28 +43,33 @@
     en: {
       skip: 'Skip to gallery',
       'nav.home': 'Home',
-      'nav.lab': 'Configurator',
+      'nav.lab': '2D Sandbox',
       'nav.game': 'The Dark Chronicles',
-      'hero.eyebrow': 'Complete studio archive · Unfiltered craft',
+      'hero.eyebrow': 'Hobbyist studio archive · Unfiltered craft',
       'hero.titlePrefix': 'Every creation',
-      'hero.titleHighlight': 'built to order',
+      'hero.titleHighlight': 'built from passion',
+      'hero.titleFlourish': 'at the bench',
       'hero.subtitle':
-        'Browse real photographs of custom Casio watches, IPS-modded Game Boys, Nintendo DSi builds, and multi-color 3D prints crafted for the RetroAvia community.',
+        'Browse real photographs of custom Casio watches, IPS-modded Game Boys, Nintendo DSi builds, and multi-color 3D prints crafted in my spare time.',
       'stats.projects': 'Projects',
       'stats.photos': 'Real photos',
       'stats.categories': 'Categories',
       'sort.featured': 'Featured',
       'sort.alpha': 'A – Z',
+      'random.btn': 'Surprise me!',
       'empty.title': 'No projects match your search',
       'empty.desc': 'Try another keyword or clear filters to explore the entire archive.',
       'empty.reset': 'Show all projects',
       'footer.eyebrow': 'Spotted a design you love?',
-      'footer.sub': 'Upload your own artwork, pick shell and options, and get an instant quote inside RetroAvia Lab.',
-      'footer.ctaConfig': 'Open Configurator',
-      'footer.ctaDm': 'Message on Instagram',
-      'lightbox.askDm': 'Ask on Instagram',
-      'lightbox.customize': 'Customize this model',
-      'lightbox.request3d': 'Request custom build',
+      'footer.sub': 'Upload your own artwork, explore shells and 3D mockups, and export renders inside the free 2D Sandbox.',
+      'footer.ctaConfig': 'Open 2D Sandbox',
+      'footer.ctaDm': 'Chat on Instagram',
+      'footer.hobbyNote': 'Amateur hobby photography archive — no commercial business activity or direct online store.',
+      'lightbox.askDm': 'Chat on Instagram',
+      'lightbox.customize': 'Try in 2D Sandbox',
+      'lightbox.request3d': 'Message on Instagram',
+      'lightbox.slideshowStart': 'Slideshow',
+      'lightbox.slideshowStop': 'Pause',
       allLabel: 'All',
       featuredBadge: 'Featured',
       searchPlaceholder: 'Search theme, model, or character (e.g. Gengar, Casio, Zelda)...',
@@ -78,6 +88,7 @@
   let filteredList = [];
   let activeProject = null;
   let activePhotoIdx = 0;
+  let slideshowTimer = null;
 
   const $ = (sel) => document.querySelector(sel);
   const grid = $('#gallery-grid');
@@ -86,9 +97,29 @@
   const searchClear = $('#search-clear');
   const resultsCount = $('#results-count');
   const emptyState = $('#empty-state');
+  const scrollProgress = $('#scroll-progress');
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canHoverTilt = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   function t(key) {
     return (I18N[lang] && I18N[lang][key]) || I18N.it[key] || key;
+  }
+
+  function animateCounter(el, target) {
+    if (!el) return;
+    if (prefersReduced || target <= 0) {
+      el.textContent = String(target);
+      return;
+    }
+    const start = performance.now();
+    const dur = 850;
+    function tick(now) {
+      const p = Math.min(1, (now - start) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
   }
 
   function applyStaticI18n() {
@@ -99,6 +130,7 @@
       const val = t(el.dataset.i18n);
       if (val) el.textContent = val;
     });
+    updateSlideshowUi();
   }
 
   function categoryLabel(catId) {
@@ -138,6 +170,23 @@
         renderGrid();
       });
       filterBar.appendChild(btn);
+    });
+  }
+
+  function attachCardTilt(card) {
+    if (!canHoverTilt || prefersReduced) return;
+    card.addEventListener('pointermove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const px = (e.clientX - rect.left) / rect.width;
+      const py = (e.clientY - rect.top) / rect.height;
+      const rx = (0.5 - py) * 7.5;
+      const ry = (px - 0.5) * 7.5;
+      card.style.setProperty('--glare-x', `${(px * 100).toFixed(1)}%`);
+      card.style.setProperty('--glare-y', `${(py * 100).toFixed(1)}%`);
+      card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-5px)`;
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.transform = '';
     });
   }
 
@@ -221,9 +270,27 @@
       body.append(cat, title, desc);
       card.append(media, body);
       card.addEventListener('click', () => openLightbox(proj, 0));
+      attachCardTilt(card);
       frag.appendChild(card);
     });
     grid.appendChild(frag);
+  }
+
+  function stopSlideshow() {
+    if (slideshowTimer) {
+      clearInterval(slideshowTimer);
+      slideshowTimer = null;
+    }
+    updateSlideshowUi();
+  }
+
+  function updateSlideshowUi() {
+    const btn = $('#lb-slideshow');
+    const lbl = $('#lb-slideshow-label');
+    if (!btn || !lbl) return;
+    const playing = Boolean(slideshowTimer);
+    btn.classList.toggle('is-playing', playing);
+    lbl.textContent = playing ? t('lightbox.slideshowStop') : t('lightbox.slideshowStart');
   }
 
   function renderLightboxPhoto() {
@@ -237,6 +304,7 @@
     $('#lb-photo-counter').textContent = `${activePhotoIdx + 1} / ${photos.length}`;
     $('#lb-prev').hidden = photos.length <= 1;
     $('#lb-next').hidden = photos.length <= 1;
+    $('#lb-slideshow').hidden = photos.length <= 1;
 
     const thumbs = $('#lb-thumbs');
     thumbs.innerHTML = '';
@@ -251,6 +319,7 @@
         ti.alt = '';
         b.appendChild(ti);
         b.addEventListener('click', () => {
+          stopSlideshow();
           activePhotoIdx = idx;
           renderLightboxPhoto();
         });
@@ -260,6 +329,7 @@
   }
 
   function openLightbox(proj, photoIdx = 0) {
+    stopSlideshow();
     activeProject = proj;
     activePhotoIdx = photoIdx;
     $('#lb-cat').textContent = categoryLabel(proj.category);
@@ -279,6 +349,7 @@
   }
 
   function closeLightbox() {
+    stopSlideshow();
     $('#lightbox').hidden = true;
     document.body.style.overflow = '';
     activeProject = null;
@@ -295,7 +366,12 @@
     $('#footer-year').textContent = String(new Date().getFullYear());
     applyStaticI18n();
 
-    // Events
+    window.addEventListener('scroll', () => {
+      if (!scrollProgress) return;
+      const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      scrollProgress.style.width = `${Math.min(100, (window.scrollY / max) * 100).toFixed(2)}%`;
+    }, { passive: true });
+
     $('#lang-toggle').addEventListener('click', () => {
       lang = lang === 'it' ? 'en' : 'it';
       localStorage.setItem('retroavia_lang', lang);
@@ -335,6 +411,22 @@
       });
     });
 
+    $('#random-btn')?.addEventListener('click', () => {
+      const pool = filteredList.length > 0 ? filteredList : manifest.projects;
+      if (!pool.length) return;
+      const pick = pool[Math.floor(Math.random() * pool.length)];
+      openLightbox(pick, 0);
+    });
+
+    $('#lb-slideshow')?.addEventListener('click', () => {
+      if (slideshowTimer) {
+        stopSlideshow();
+      } else if (activeProject && activeProject.photos.length > 1) {
+        slideshowTimer = setInterval(() => stepPhoto(1), 2400);
+        updateSlideshowUi();
+      }
+    });
+
     $('#reset-filters-btn').addEventListener('click', () => {
       activeCat = 'all';
       searchQuery = '';
@@ -346,17 +438,16 @@
 
     $('#lb-close').addEventListener('click', closeLightbox);
     $('#lightbox [data-close-lightbox]').addEventListener('click', closeLightbox);
-    $('#lb-prev').addEventListener('click', () => stepPhoto(-1));
-    $('#lb-next').addEventListener('click', () => stepPhoto(1));
+    $('#lb-prev').addEventListener('click', () => { stopSlideshow(); stepPhoto(-1); });
+    $('#lb-next').addEventListener('click', () => { stopSlideshow(); stepPhoto(1); });
 
     document.addEventListener('keydown', (e) => {
       if ($('#lightbox').hidden) return;
       if (e.key === 'Escape') closeLightbox();
-      else if (e.key === 'ArrowLeft') stepPhoto(-1);
-      else if (e.key === 'ArrowRight') stepPhoto(1);
+      else if (e.key === 'ArrowLeft') { stopSlideshow(); stepPhoto(-1); }
+      else if (e.key === 'ArrowRight') { stopSlideshow(); stepPhoto(1); }
     });
 
-    // Swipe support on lightbox stage
     let touchStartX = null;
     const stage = $('.lb-stage');
     stage.addEventListener('touchstart', (e) => {
@@ -366,7 +457,7 @@
       if (touchStartX === null) return;
       const dx = e.changedTouches[0].clientX - touchStartX;
       touchStartX = null;
-      if (Math.abs(dx) > 40) stepPhoto(dx > 0 ? -1 : 1);
+      if (Math.abs(dx) > 40) { stopSlideshow(); stepPhoto(dx > 0 ? -1 : 1); }
     }, { passive: true });
 
     try {
@@ -374,8 +465,8 @@
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       manifest = await res.json();
       const totalPhotos = manifest.projects.reduce((acc, p) => acc + p.photos.length, 0);
-      $('#stat-projects').textContent = String(manifest.projects.length);
-      $('#stat-photos').textContent = String(totalPhotos);
+      animateCounter($('#stat-projects'), manifest.projects.length);
+      animateCounter($('#stat-photos'), totalPhotos);
       renderFilters();
       renderGrid();
     } catch {

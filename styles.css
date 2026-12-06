@@ -13,6 +13,8 @@
   --gradient: linear-gradient(90deg, #c1272d, #e8b04b);
   --gradient-diag: linear-gradient(135deg, #c1272d, #e8b04b);
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', ui-sans-serif, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
   --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -347,17 +349,46 @@ img {
 
 .hero-title {
   margin-top: 1.25rem;
-  font-size: clamp(2.1rem, 5vw, 3.35rem);
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 5.2vw, 3.5rem);
+  font-weight: 700;
   letter-spacing: -0.035em;
-  line-height: 1.08;
+  line-height: 1.07;
+}
+
+.serif-flourish {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
 }
 
 .gradient-text {
-  background: var(--gradient);
+  background: linear-gradient(90deg, #c1272d, #e8b04b, #f6efe4, #e8b04b, #c1272d);
+  background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .text-shimmer {
+    animation: galleryShimmer 7s linear infinite;
+  }
+  @keyframes galleryShimmer {
+    to { background-position: 220% center; }
+  }
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  width: 0%;
+  z-index: 100;
+  background: var(--gradient);
+  pointer-events: none;
 }
 
 .hero-subtitle {
@@ -460,6 +491,33 @@ img {
   color: var(--ink);
 }
 
+.controls-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.random-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(232, 176, 75, 0.45);
+  background: rgba(232, 176, 75, 0.12);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.random-btn:hover {
+  background: rgba(232, 176, 75, 0.22);
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
 .sort-group {
   display: inline-flex;
   padding: 0.25rem;
@@ -559,7 +617,8 @@ img {
 }
 
 .project-card {
-  group: card;
+  position: relative;
+  transform-style: preserve-3d;
   display: flex;
   flex-direction: column;
   text-align: left;
@@ -570,7 +629,22 @@ img {
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.06),
     0 18px 34px -20px rgba(0, 0, 0, 0.8);
-  transition: transform 0.45s var(--ease-fluid), border-color 0.35s ease, box-shadow 0.45s var(--ease-fluid);
+  transition: transform 0.22s ease-out, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0;
+  background: radial-gradient(280px circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(232, 176, 75, 0.14), transparent 65%);
+  transition: opacity 0.25s ease;
+}
+
+.project-card:hover::before {
+  opacity: 1;
 }
 
 .project-card:hover {
@@ -918,10 +992,46 @@ img {
   right: 0.75rem;
 }
 
-.lb-counter {
+.lb-counter-bar {
   position: absolute;
   bottom: 0.75rem;
   right: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.lb-slideshow-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.24rem 0.7rem;
+  border-radius: 9999px;
+  background: rgba(18, 14, 12, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.lb-slideshow-btn.is-playing {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.lb-play-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--ink-muted);
+}
+
+.lb-slideshow-btn.is-playing .lb-play-dot {
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+
+.lb-counter {
   padding: 0.22rem 0.65rem;
   border-radius: 9999px;
   background: rgba(18, 14, 12, 0.85);
