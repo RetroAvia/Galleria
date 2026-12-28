@@ -637,6 +637,8 @@ img {
 .project-card {
   position: relative;
   transform-style: preserve-3d;
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 320px;
   display: flex;
   flex-direction: column;
   text-align: left;
